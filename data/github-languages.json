@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-14",
-  "repos": 43,
+  "updated": "2026-11-27",
+  "repos": 44,
   "languages": [
     {
       "name": "PHP",
@@ -8,15 +8,15 @@
     },
     {
       "name": "HTML",
-      "bytes": 12237017
+      "bytes": 12250767
     },
     {
       "name": "JavaScript",
-      "bytes": 6798408
+      "bytes": 6984338
     },
     {
       "name": "CSS",
-      "bytes": 5021254
+      "bytes": 5041375
     },
     {
       "name": "Less",
@@ -71,6 +71,10 @@
       "bytes": 23443
     },
     {
+      "name": "Java",
+      "bytes": 17628
+    },
+    {
       "name": "TypeScript",
       "bytes": 17506
     },
@@ -83,8 +87,8 @@
       "bytes": 8147
     },
     {
-      "name": "Java",
-      "bytes": 6255
+      "name": "NSIS",
+      "bytes": 4391
     },
     {
       "name": "TeX",
